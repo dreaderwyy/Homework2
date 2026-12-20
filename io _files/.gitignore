@@ -1,0 +1,15 @@
+# IntelliJ IDEA
+/.idea/
+*.iml
+/out/
+
+# Maven
+/target/
+
+# Files created by the homework examples
+/hw_notes/
+/app.log
+/filtered/
+/legacy_1251.txt
+/converted_utf8.txt
+/should_not_exist.txt
